@@ -21,6 +21,14 @@
     </style>
 </head>
 <body>
-    <iframe src="https://script.google.com/macros/s/AKfycbwatetoGWy2TCHyLISZhSGy_RtNQ0QbvxtPZSwvLfRBYs8y3IvsKIlL7t-9EgfcJMVo/exec" title="Portal SPMB Ukhuwah"></iframe>
+    <iframe id="app-frame" title="Portal SPMB Ukhuwah"></iframe>
+    <script>
+        // 1. Masukkan kembali Link Google Script Anda di dalam tanda kutip di bawah ini
+        var scriptUrl = "https://script.google.com/macros/s/AKfycbwatetoGWy2TCHyLISZhSGy_RtNQ0QbvxtPZSwvLfRBYs8y3IvsKIlL7t-9EgfcJMVo/exec";
+        
+        // 2. Tangkap parameter dari URL (misal: ?page=admin) dan teruskan ke Iframe
+        var urlParams = window.location.search;
+        document.getElementById("app-frame").src = scriptUrl + urlParams;
+    </script>
 </body>
 </html>
