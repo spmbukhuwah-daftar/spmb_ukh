@@ -7,7 +7,10 @@
 
     <title>SPMB SIT Ukhuwah</title>
 
-    <!-- FAVICON SPMB SIT UKHUWAH -->
+    <!-- =====================================
+         FAVICON SPMB SIT UKHUWAH
+    ====================================== -->
+
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
 
     <link rel="icon"
@@ -31,6 +34,10 @@
 
     <meta name="theme-color" content="#073B70">
 
+    <!-- =====================================
+         CSS TAMPILAN APLIKASI
+    ====================================== -->
+
     <style>
         body, html {
             margin: 0;
@@ -47,27 +54,54 @@
             display: block;
         }
     </style>
+
 </head>
 
 <body>
+
     <script>
-        // 1. Link Web App Google Script
+
+        // =====================================
+        // 1. LINK GOOGLE APPS SCRIPT
+        // =====================================
+
         var scriptUrl = "https://script.google.com/macros/s/AKfycbwatetoGWy2TCHyLISZhSGy_RtNQ0QbvxtPZSwvLfRBYs8y3IvsKIlL7t-9EgfcJMVo/exec";
 
-        // 2. Logika Penggabung Parameter Anti-Error
+
+        // =====================================
+        // 2. PENGGABUNG PARAMETER URL
+        // =====================================
+
         var urlParams = window.location.search;
+
         var finalUrl = scriptUrl;
 
         if (urlParams) {
+
             if (scriptUrl.indexOf('?') > -1) {
+
                 finalUrl = scriptUrl + '&' + urlParams.substring(1);
+
             } else {
+
                 finalUrl = scriptUrl + urlParams;
+
             }
+
         }
 
-        // 3. Render iframe
-        document.write('<iframe src="' + finalUrl + '" title="Portal SPMB Ukhuwah"></iframe>');
+
+        // =====================================
+        // 3. MENAMPILKAN APLIKASI MELALUI IFRAME
+        // =====================================
+
+        document.write(
+            '<iframe src="' +
+            finalUrl +
+            '" title="Portal SPMB Ukhuwah"></iframe>'
+        );
+
     </script>
+
 </body>
 </html>
