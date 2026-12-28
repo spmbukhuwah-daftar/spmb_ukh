@@ -1,23 +1,48 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
     <title>SPMB SIT Ukhuwah</title>
+
+    <!-- FAVICON SPMB SIT UKHUWAH -->
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+
+    <meta name="theme-color" content="#073B70">
+
     <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #F4F7FE; }
-        iframe { width: 100%; height: 100%; border: none; display: block; }
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background-color: #F4F7FE;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
     </style>
 </head>
+
 <body>
     <script>
-        // 1. Ganti tulisan di dalam tanda kutip dengan Link Web App Google Script Anda
+        // 1. Link Web App Google Script
         var scriptUrl = "https://script.google.com/macros/s/AKfycbwatetoGWy2TCHyLISZhSGy_RtNQ0QbvxtPZSwvLfRBYs8y3IvsKIlL7t-9EgfcJMVo/exec";
-        
+
         // 2. Logika Penggabung Parameter Anti-Error
         var urlParams = window.location.search;
         var finalUrl = scriptUrl;
-        
+
         if (urlParams) {
             if (scriptUrl.indexOf('?') > -1) {
                 finalUrl = scriptUrl + '&' + urlParams.substring(1);
@@ -25,8 +50,8 @@
                 finalUrl = scriptUrl + urlParams;
             }
         }
-        
-        // 3. Render iframe secara instan
+
+        // 3. Render iframe
         document.write('<iframe src="' + finalUrl + '" title="Portal SPMB Ukhuwah"></iframe>');
     </script>
 </body>
